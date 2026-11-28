@@ -1,23 +1,27 @@
 # Sweta's Student Portfolio
-A responsive personal portfolio page created for Week 1 of my Web Development Internship. It introduces me, lists my skills, showcases three sample projects, and includes a contact form.
+
+A responsive personal portfolio page created for Week 1 and styled for Week 2 of my Web Development Internship. It introduces me, lists my skills, showcases sample projects, and includes a contact form.
 
 ## Features
-- Semantic HTML5 structure with header, navigation, main sections, articles, and footer
-- About and skills sections
-- Three project cards
-- Contact form with name, email, and message fields
-- Responsive layout for smaller screens
-- Alternative text for the profile image
 
-## Built With
-- HTML5
-- CSS3
+- Semantic HTML5 structure
+- Responsive layout built with CSS Grid and Flexbox
+- Google Fonts Poppins typography
+- Hover and keyboard focus states
+- About, skills, projects, and contact sections
+- Reduced-motion preference support
 
-## View the Page
-Open `index.html` in a web browser.
+## Files
 
-## Project Structure
-```text
-week1-html-portfolio/
-├── index.html
-└── README.md
+- `index.html` — page content and semantic structure
+- `style.css` — colors, typography, layout, and responsive styling
+
+## Run locally
+
+Open `index.html` in a web browser. The Google Font requires an internet connection; system sans-serif fonts are used as a fallback.
+
+## Note
+
+The project cards and biography are starter content. The contact form uses a `mailto` action and depends on the visitor having an email app configured.
+
+Created by Sweta for the Web Development Internship.
