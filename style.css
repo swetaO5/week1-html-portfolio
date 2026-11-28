@@ -75,3 +75,32 @@ footer { padding: 22px 0; text-align: center; color: var(--muted); }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
 
+
+/* Week 3 JavaScript feature styling */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #f2f4f8;
+  --muted: #b7c0cf;
+  --accent: #ff956f;
+  --accent-dark: #ffb094;
+  --paper: #202938;
+  --wash: #111827;
+  --line: #394557;
+  --shadow: 0 12px 35px rgb(0 0 0 / 28%);
+}
+:root[data-theme="dark"] .hero { background: linear-gradient(130deg, #202938 58%, #392c32); }
+:root[data-theme="dark"] article { background: #253143; }
+:root[data-theme="dark"] .skills li { background: #493b3b; color: #ffd0bd; }
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] textarea { background: #172130; color: var(--ink); border-color: var(--line); }
+.theme-toggle { padding: 9px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--ink); font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; transition: background-color .2s ease, transform .2s ease; }
+.theme-toggle:hover { transform: translateY(-2px); }
+.form-message { min-height: 1.5em; margin: 0; font-size: .92rem; }
+.form-message.error { color: #c43d2f; }
+:root[data-theme="dark"] .form-message.error { color: #ff9b8e; }
+.form-message.success { color: #287b4b; }
+:root[data-theme="dark"] .form-message.success { color: #7fe0a6; }
+.back-to-top { position: fixed; right: 22px; bottom: 22px; z-index: 10; width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--accent); color: #fff; font-size: 1.5rem; font-weight: 700; box-shadow: var(--shadow); cursor: pointer; transition: transform .2s ease, background-color .2s ease; }
+.back-to-top:hover { transform: translateY(-3px); background: var(--accent-dark); }
+.back-to-top[hidden] { display: none; }
+@media (max-width: 700px) { .theme-toggle { align-self: flex-start; } }

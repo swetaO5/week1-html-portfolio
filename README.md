@@ -1,6 +1,6 @@
 # Sweta's Student Portfolio
 
-A responsive personal portfolio page created for Week 1 and styled for Week 2 of my Web Development Internship. It introduces me, lists my skills, showcases sample projects, and includes a contact form.
+A responsive personal portfolio page created for Week 1, styled for Week 2, and made interactive for Week 3 of my Web Development Internship. It introduces me, lists my skills, showcases sample projects, and includes a contact form.
 
 ## Features
 
@@ -14,7 +14,14 @@ A responsive personal portfolio page created for Week 1 and styled for Week 2 of
 ## Files
 
 - `index.html` — page content and semantic structure
-- `style.css` — colors, typography, layout, and responsive styling
+- `style.css` — colors, typography, layout, responsive styling, and theme colors
+- `script.js` — dark/light toggle, contact email validation, and back-to-top behavior
+
+## Week 3 interactions
+
+- Use the Dark mode button in the header to switch themes.
+- Submit the contact form with an empty or malformed email to see the validation message.
+- Scroll down to reveal the circular back-to-top button.
 
 ## Run locally
 

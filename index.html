@@ -17,6 +17,7 @@
       <nav aria-label="Main navigation"><ul>
         <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
       </ul></nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Dark mode</button>
     </div>
   </header>
   <main class="wrap" id="home">
@@ -40,15 +41,18 @@
       </div>
     </section>
     <section id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Let’s connect</h2><p>Have a project idea or learning resource to share? Send me a message.</p>
-      <form action="mailto:swetayvns05@gmail.com" method="post" enctype="text/plain">
+      <form id="contactForm" action="mailto:swetayvns05@gmail.com" method="post" enctype="text/plain" novalidate>
         <label for="name">Name<input id="name" name="name" type="text" autocomplete="name" required></label>
-        <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required aria-describedby="formMessage"></label>
         <label for="message">Message<textarea id="message" name="message" required></textarea></label>
         <button class="button" type="submit">Send message</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
       </form>
     </section>
   </main>
   <footer><div class="wrap"><p>© 2026 Sweta · Built with semantic HTML</p></div></footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" hidden>↑</button>
+  <script src="script.js" defer></script>
 </body>
 </html>
 
